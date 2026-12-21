@@ -1,0 +1,116 @@
+Databricks SLM Accelerator
+Copyright 2026 Databricks, Inc.
+
+This product is licensed under the Databricks License. See the LICENSE.md
+file for the full license text.
+
+This product includes software developed by third parties. Below is a list
+of those third-party components and their respective licenses.
+
+________________________________________________________________________________
+
+MIT License (https://opensource.org/licenses/MIT)
+
+  bitsandbytes
+  https://github.com/bitsandbytes-foundation/bitsandbytes
+  Copyright (c) Tim Dettmers
+
+  pydantic
+  https://github.com/pydantic/pydantic
+  Copyright (c) 2017-2024 Samuel Colvin and other contributors
+
+  PyYAML
+  https://github.com/yaml/pyyaml
+  Copyright (c) 2017-2021 Ingy dot Net, Copyright (c) 2006-2016 Kirill Simonov
+
+  plotly
+  https://github.com/plotly/plotly.py
+  Copyright (c) 2016-2024 Plotly Technologies Inc.
+
+  pytest
+  https://github.com/pytest-dev/pytest
+  Copyright (c) 2004 Holger Krekel and others
+
+  pytest-cov
+  https://github.com/pytest-dev/pytest-cov
+  Copyright (c) 2010 Marc Schlaich
+
+________________________________________________________________________________
+
+BSD 3-Clause License (https://opensource.org/licenses/BSD-3-Clause)
+
+  PyTorch (torch)
+  https://github.com/pytorch/pytorch
+  Copyright (c) 2016-present Facebook, Inc. (Adam Paszke)
+
+  protobuf
+  https://github.com/protocolbuffers/protobuf
+  Copyright (c) 2008 Google Inc.
+
+  pandas
+  https://github.com/pandas-dev/pandas
+  Copyright (c) 2008-2011 AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team
+
+  altair
+  https://github.com/vega/altair
+  Copyright (c) 2015-2024 Vega-Altair Developers
+
+________________________________________________________________________________
+
+Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+
+  transformers
+  https://github.com/huggingface/transformers
+  Copyright (c) 2018-present The HuggingFace Team
+
+  trl
+  https://github.com/huggingface/trl
+  Copyright (c) 2020-present The HuggingFace Team
+
+  peft
+  https://github.com/huggingface/peft
+  Copyright (c) 2022-present The HuggingFace Team
+
+  accelerate
+  https://github.com/huggingface/accelerate
+  Copyright (c) 2021-present The HuggingFace Team
+
+  datasets
+  https://github.com/huggingface/datasets
+  Copyright (c) 2020-present The HuggingFace Team
+
+  huggingface_hub
+  https://github.com/huggingface/huggingface_hub
+  Copyright (c) 2020-present The HuggingFace Team
+
+  sentencepiece
+  https://github.com/google/sentencepiece
+  Copyright (c) 2018 Google Inc.
+
+  mlflow / mlflow-skinny
+  https://github.com/mlflow/mlflow
+  Copyright (c) 2018-present Databricks, Inc.
+
+  pyarrow
+  https://github.com/apache/arrow
+  Copyright (c) 2016-present The Apache Software Foundation
+
+  rouge-score
+  https://github.com/google-research/google-research
+  Copyright (c) 2022 The rouge Authors
+
+  databricks-sdk
+  https://github.com/databricks/databricks-sdk-py
+  Copyright (c) 2023 Databricks, Inc.
+
+  streamlit
+  https://github.com/streamlit/streamlit
+  Copyright (c) 2018-present Snowflake Inc.
+
+________________________________________________________________________________
+
+Matplotlib License (https://matplotlib.org/stable/users/project/license.html)
+
+  matplotlib
+  https://github.com/matplotlib/matplotlib
+  Copyright (c) 2012-present Matplotlib Development Team

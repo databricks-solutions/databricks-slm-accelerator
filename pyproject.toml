@@ -8,7 +8,7 @@ version = "0.2.0"
 description = "Fine-tune, evaluate, register and serve small language models on Databricks AI Runtime."
 readme = "README.md"
 requires-python = ">=3.12"
-license = { text = "Apache-2.0" }
+license = { file = "LICENSE.md" }
 
 # Runtime dependencies live in requirements.txt, pinned to what resolves on
 # AI Runtime. They are not repeated here so the two cannot drift apart.

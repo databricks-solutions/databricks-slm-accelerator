@@ -493,4 +493,4 @@ The suite is offline and CPU-only by design. Models are built from configs in co
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Databricks License. See [LICENSE.md](LICENSE.md) and [NOTICE.txt](NOTICE.txt).
