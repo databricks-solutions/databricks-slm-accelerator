@@ -77,8 +77,10 @@ No data yet? The SFT configs can train straight from the Hub. Replace `train_dat
 
 ```yaml
 data:
-  hub_dataset: tatsu-lab/alpaca
+  hub_dataset: databricks/databricks-dolly-15k
   hub_train_split: train[:2000]   # a small slice for a first run; validation is held out from it
+  input_column: context           # Dolly names its columns instruction / context / response
+  output_column: response
 ```
 
 **2. Choose it in one place.** `jobs/air/pipeline.env` names the config that every stage of the pipeline runs. It ships pointing at `sft_phi3_config.yaml`; change the default to your config:
@@ -294,12 +296,14 @@ The secret is read once per node through the Databricks SDK and exported as `HF_
 
 ```yaml
 data:
-  hub_dataset: tatsu-lab/alpaca      # org/name
+  hub_dataset: databricks/databricks-dolly-15k  # org/name
   hub_dataset_config: null           # the dataset's config name, if it has several
   hub_revision: null                 # pin a commit or tag
   hub_train_split: train             # any split expression, e.g. train[:90%]
   hub_val_split: null                # unset: split off val_split_ratio of train
   data_format: alpaca                # column mapping as for files
+  input_column: context              # Dolly's names for the input and output columns
+  output_column: response
 ```
 
 The schema requires exactly one training source: `train_data_path`, `train_table` or `hub_dataset`. Every task reads all three through `src/utils/data_sources.py`. Text classification derives its label mapping once from the training split: the config's `label_names`, else a Hub `ClassLabel`'s names, else the sorted string labels. That one mapping is applied to every split, and the names are written into the model config, so the endpoint returns `"positive"` rather than `LABEL_1`.
@@ -496,6 +500,8 @@ The suite is offline and CPU-only by design. Models are built from configs in co
 (c) 2026 Databricks, Inc. All rights reserved.
 
 The source in this project is provided subject to the [Databricks License](https://databricks.com/db-license-source). See [LICENSE.md](LICENSE.md) for details.
+
+Models and datasets downloaded from the Hugging Face Hub are not part of this project and carry their own licenses; check each model and dataset card before use. In the examples, Llama 3.2 is gated and covered by Meta's Llama 3.2 Community License, `stanfordnlp/imdb` is listed on the Hub under an "other" license, and `databricks/databricks-dolly-15k` is CC BY-SA 3.0.
 
 For full third-party attribution, see [NOTICE.txt](NOTICE.txt).
 
