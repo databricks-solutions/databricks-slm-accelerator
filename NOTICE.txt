@@ -1,144 +1,118 @@
-Databricks SLM Accelerator
-Copyright 2026 Databricks, Inc.
+Copyright (2026) Databricks, Inc. This Software includes software developed at Databricks (https://www.databricks.com/) and its use is subject to the included LICENSE file.
 
-This product is licensed under the Databricks License. See the LICENSE.md
-file for the full license text.
+Dependencies are grouped below by license. The full text of each license is available via the link in the section header.
 
-This product includes software developed by third parties. Below is a list
-of those third-party components and their respective licenses.
+MIT License
+This Software contains code from the following open source projects, licensed under the MIT license (https://opensource.org/licenses/MIT).
 
-________________________________________________________________________________
+Package: bitsandbytes
+Project URL: https://github.com/bitsandbytes-foundation/bitsandbytes
+Copyright: Copyright (c) Facebook, Inc. and its affiliates.
 
-MIT License (https://opensource.org/licenses/MIT)
+Package: pydantic
+Project URL: https://github.com/pydantic/pydantic
+Copyright: Copyright (c) 2017 to present Pydantic Services Inc. and individual contributors.
 
-  bitsandbytes
-  https://github.com/bitsandbytes-foundation/bitsandbytes
-  Copyright (c) Facebook, Inc. and its affiliates.
+Package: PyYAML
+Project URL: https://github.com/yaml/pyyaml
+Copyright: Copyright (c) 2017-2021 Ingy döt Net Copyright (c) 2006-2016 Kirill Simonov
 
-  pydantic
-  https://github.com/pydantic/pydantic
-  Copyright (c) 2017 to present Pydantic Services Inc. and individual contributors.
+Package: plotly
+Project URL: https://github.com/plotly/plotly.py
+Copyright: Copyright (c) 2016-2026 Plotly Technologies Inc.
 
-  PyYAML
-  https://github.com/yaml/pyyaml
-  Copyright (c) 2017-2021 Ingy döt Net
-  Copyright (c) 2006-2016 Kirill Simonov
+Apache License 2.0
+This Software contains code from the following open source projects, licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
 
-  plotly
-  https://github.com/plotly/plotly.py
-  Copyright (c) 2016-2026 Plotly Technologies Inc.
+Package: transformers
+Project URL: https://github.com/huggingface/transformers
+Copyright: Copyright 2018- The Hugging Face team. All rights reserved.
 
-  pytest
-  https://github.com/pytest-dev/pytest
-  Copyright (c) 2004 Holger Krekel and others
+Package: trl
+Project URL: https://github.com/huggingface/trl
+Copyright: Copyright 2020-2026 The HuggingFace Team
 
-  pytest-cov
-  https://github.com/pytest-dev/pytest-cov
-  Copyright (c) 2010 Meme Dough
+Package: peft
+Project URL: https://github.com/huggingface/peft
+Copyright: Copyright 2023-present the HuggingFace Inc. team.
 
-________________________________________________________________________________
+Package: accelerate
+Project URL: https://github.com/huggingface/accelerate
+Copyright: Copyright 2021 The HuggingFace Team. All rights reserved.
 
-BSD 3-Clause License (https://opensource.org/licenses/BSD-3-Clause)
+Package: datasets
+Project URL: https://github.com/huggingface/datasets
+Copyright: Copyright 2020 The HuggingFace Datasets Authors and the TensorFlow Datasets Authors.
 
-  torch (PyTorch)
-  https://github.com/pytorch/pytorch
-  Copyright (c) 2016-     Facebook, Inc            (Adam Paszke)
-  Copyright (c) 2014-     Facebook, Inc            (Soumith Chintala)
-  Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
-  Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
-  Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
-  Copyright (c) 2011-2013 NYU                      (Clement Farabet)
-  Additional copyright holders are listed in the upstream LICENSE file.
+Package: huggingface_hub
+Project URL: https://github.com/huggingface/huggingface_hub
+Copyright: Copyright 2022-present, the HuggingFace Inc. team.
 
-  protobuf
-  https://github.com/protocolbuffers/protobuf
-  Copyright 2008 Google Inc.  All rights reserved.
+Package: tokenizers
+Project URL: https://github.com/huggingface/tokenizers
+Copyright: Copyright tokenizers Authors.
 
-  numpy
-  https://github.com/numpy/numpy
-  Copyright (c) 2005-2026, NumPy Developers.
+Package: sentencepiece
+Project URL: https://github.com/google/sentencepiece
+Copyright: Copyright 2016 Google Inc.
 
-  pandas
-  https://github.com/pandas-dev/pandas
-  Copyright (c) 2008-2011, AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team
-  Copyright (c) 2011-2026, Open source contributors.
+Package: mlflow
+Project URL: https://github.com/mlflow/mlflow
+Copyright: Copyright 2018 Databricks, Inc. All rights reserved.
 
-  altair
-  https://github.com/vega/altair
-  Copyright (c) 2015-2025, Vega-Altair Developers
+Package: mlflow-skinny
+Project URL: https://github.com/mlflow/mlflow
+Copyright: Copyright 2018 Databricks, Inc. All rights reserved.
 
-  flash-attn (optional, not installed by default)
-  https://github.com/Dao-AILab/flash-attention
-  Copyright (c) 2022, the respective contributors, as shown by the AUTHORS file.
+Package: pyarrow (Apache Arrow)
+Project URL: https://github.com/apache/arrow
+Copyright: Copyright 2016-2026 The Apache Software Foundation
 
-________________________________________________________________________________
+Package: rouge-score
+Project URL: https://github.com/google-research/google-research/tree/master/rouge
+Copyright: Copyright 2026 The Google Research Authors.
 
-Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+Package: databricks-sdk
+Project URL: https://github.com/databricks/databricks-sdk-py
+Copyright: Copyright 2023 Databricks, Inc. All rights reserved.
 
-  transformers
-  https://github.com/huggingface/transformers
-  Copyright 2018- The Hugging Face team. All rights reserved.
+Package: streamlit
+Project URL: https://github.com/streamlit/streamlit
+Copyright: Copyright (c) Streamlit Inc. (2018-2022) Snowflake Inc. (2022-2026)
 
-  trl
-  https://github.com/huggingface/trl
-  Copyright 2020-2026 The HuggingFace Team
+Apache License 2.0 or BSD 2-Clause License
+This Software contains code from the following open source projects, licensed under the Apache License 2.0 or BSD 2-Clause License, at the user's option (https://www.apache.org/licenses/LICENSE-2.0; https://opensource.org/licenses/BSD-2-Clause).
 
-  peft
-  https://github.com/huggingface/peft
-  Copyright 2023-present the HuggingFace Inc. team.
+Package: packaging
+Project URL: https://github.com/pypa/packaging
+Copyright: Copyright (c) Donald Stufft and individual contributors.
 
-  accelerate
-  https://github.com/huggingface/accelerate
-  Copyright 2020 The HuggingFace Team. All rights reserved.
+BSD 3-Clause License
+This Software contains code from the following open source projects, licensed under the BSD 3-Clause license (https://opensource.org/license/bsd-3-clause).
 
-  datasets
-  https://github.com/huggingface/datasets
-  Copyright 2020 The HuggingFace Datasets Authors and the TensorFlow Datasets Authors.
+Package: torch (PyTorch)
+Project URL: https://github.com/pytorch/pytorch
+Copyright: Copyright (c) 2016- Facebook, Inc (Adam Paszke) Copyright (c) 2014- Facebook, Inc (Soumith Chintala) Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert) Copyright (c) 2012-2014 Deepmind Technologies (Koray Kavukcuoglu) Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu) Copyright (c) 2011-2013 NYU (Clement Farabet) Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston) Copyright (c) 2006 Idiap Research Institute (Samy Bengio) Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz) Copyright (c) 2016-present, Facebook Inc. Copyright (c) 2016 Facebook Inc. Copyright (c) 2015 Google Inc. Copyright (c) 2015 Yangqing Jia Copyright 2019-2020 Kakao Brain Copyright (c) 2022 Cruise LLC. Copyright (c) 2024 Tri Dao. Copyright (c) 2021, 2023-2026 Arm Limited and/or its affiliates Copyright(c) 2013, 2014, 2015, the respective contributors Copyright(c) 2015, 2016 the respective contributors Copyright (c) 2014, The Regents of the University of California (Regents) Copyright (c) 2014, the respective contributors
 
-  huggingface_hub
-  https://github.com/huggingface/huggingface_hub
-  Copyright 2020 The HuggingFace Team. All rights reserved.
+Package: protobuf
+Project URL: https://github.com/protocolbuffers/protobuf
+Copyright: Copyright 2008 Google Inc. All rights reserved.
 
-  tokenizers
-  https://github.com/huggingface/tokenizers
+Package: numpy
+Project URL: https://github.com/numpy/numpy
+Copyright: Copyright (c) 2005-2026, NumPy Developers.
 
-  sentencepiece
-  https://github.com/google/sentencepiece
-  Copyright 2016 Google Inc.
+Package: pandas
+Project URL: https://github.com/pandas-dev/pandas
+Copyright: Copyright (c) 2008-2011, AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team Copyright (c) 2011-2026, Open source contributors.
 
-  mlflow / mlflow-skinny
-  https://github.com/mlflow/mlflow
-  Copyright 2018 Databricks, Inc.  All rights reserved.
+Package: altair
+Project URL: https://github.com/vega/altair
+Copyright: Copyright (c) 2015-2025, Vega-Altair Developers
 
-  pyarrow (Apache Arrow)
-  https://github.com/apache/arrow
-  Copyright 2016-2026 The Apache Software Foundation
+Matplotlib License
+This Software contains code from the following open source projects, licensed under the Matplotlib License (https://matplotlib.org/stable/project/license.html).
 
-  rouge-score
-  https://github.com/google-research/google-research/tree/master/rouge
-  Copyright 2026 The Google Research Authors.
-
-  databricks-sdk
-  https://github.com/databricks/databricks-sdk-py
-  Copyright 2023 Databricks, Inc.  All rights reserved.
-
-  streamlit
-  https://github.com/streamlit/streamlit
-  Copyright (c) Streamlit Inc. (2018-2022) Snowflake Inc. (2022-2026)
-
-________________________________________________________________________________
-
-Apache License 2.0 or BSD 2-Clause License, at the user's option
-
-  packaging
-  https://github.com/pypa/packaging
-  Copyright (c) Donald Stufft and individual contributors.
-
-________________________________________________________________________________
-
-Matplotlib License (https://matplotlib.org/stable/project/license.html)
-
-  matplotlib
-  https://github.com/matplotlib/matplotlib
-  Copyright (c) 2012- Matplotlib Development Team; All Rights Reserved
-  Copyright (c) 2002-2011 John D. Hunter; All Rights Reserved
+Package: matplotlib
+Project URL: https://github.com/matplotlib/matplotlib
+Copyright: Copyright (c) 2012- Matplotlib Development Team; All Rights Reserved Copyright (c) 2002-2011 John D. Hunter; All Rights Reserved
