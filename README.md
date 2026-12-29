@@ -504,39 +504,3 @@ The source in this project is provided subject to the [Databricks License](https
 Models and datasets downloaded from the Hugging Face Hub are not part of this project and carry their own licenses; check each model and dataset card before use. In the examples, Llama 3.2 is gated and covered by Meta's Llama 3.2 Community License, `stanfordnlp/imdb` is listed on the Hub under an "other" license, and `databricks/databricks-dolly-15k` is CC BY-SA 3.0.
 
 For full third-party attribution, see [NOTICE.txt](NOTICE.txt).
-
-<details>
-<summary><strong>Third-Party Licenses</strong></summary>
-
-| Package | Version | License | Project URL |
-|---------|---------|---------|-------------|
-| [torch](https://github.com/pytorch/pytorch) | ==2.15.0 | BSD-3-Clause | https://github.com/pytorch/pytorch |
-| [transformers](https://github.com/huggingface/transformers) | ==5.22.2 | Apache-2.0 | https://github.com/huggingface/transformers |
-| [trl](https://github.com/huggingface/trl) | ≥1.17 | Apache-2.0 | https://github.com/huggingface/trl |
-| [peft](https://github.com/huggingface/peft) | ≥0.21 | Apache-2.0 | https://github.com/huggingface/peft |
-| [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | ≥0.50 | MIT | https://github.com/bitsandbytes-foundation/bitsandbytes |
-| [accelerate](https://github.com/huggingface/accelerate) | ==1.15.0 | Apache-2.0 | https://github.com/huggingface/accelerate |
-| [datasets](https://github.com/huggingface/datasets) | ≥5.2 | Apache-2.0 | https://github.com/huggingface/datasets |
-| [huggingface_hub](https://github.com/huggingface/huggingface_hub) | unpinned | Apache-2.0 | https://github.com/huggingface/huggingface_hub |
-| [tokenizers](https://github.com/huggingface/tokenizers) | unpinned | Apache-2.0 | https://github.com/huggingface/tokenizers |
-| [sentencepiece](https://github.com/google/sentencepiece) | ≥0.2 | Apache-2.0 | https://github.com/google/sentencepiece |
-| [protobuf](https://github.com/protocolbuffers/protobuf) | ==6.33.5 | BSD-3-Clause | https://github.com/protocolbuffers/protobuf |
-| [mlflow](https://github.com/mlflow/mlflow) | ≥3.7 | Apache-2.0 | https://github.com/mlflow/mlflow |
-| [mlflow-skinny](https://github.com/mlflow/mlflow) | ≥3.1.0 | Apache-2.0 | https://github.com/mlflow/mlflow |
-| [pyarrow](https://github.com/apache/arrow) | <25 | Apache-2.0 | https://github.com/apache/arrow |
-| [pydantic](https://github.com/pydantic/pydantic) | ≥2.0 | MIT | https://github.com/pydantic/pydantic |
-| [PyYAML](https://github.com/yaml/pyyaml) | ≥6.0 | MIT | https://github.com/yaml/pyyaml |
-| [rouge-score](https://github.com/google-research/google-research/tree/master/rouge) | ≥0.1.2 | Apache-2.0 | https://github.com/google-research/google-research/tree/master/rouge |
-| [databricks-sdk](https://github.com/databricks/databricks-sdk-py) | ≥0.40.0 | Apache-2.0 | https://github.com/databricks/databricks-sdk-py |
-| [numpy](https://github.com/numpy/numpy) | unpinned | BSD-3-Clause | https://github.com/numpy/numpy |
-| [pandas](https://github.com/pandas-dev/pandas) | ≥2.0.0 | BSD-3-Clause | https://github.com/pandas-dev/pandas |
-| [streamlit](https://github.com/streamlit/streamlit) | ≥1.40.0 | Apache-2.0 | https://github.com/streamlit/streamlit |
-| [plotly](https://github.com/plotly/plotly.py) | ≥5.18.0 | MIT | https://github.com/plotly/plotly.py |
-| [altair](https://github.com/vega/altair) | ≥5.2.0 | BSD-3-Clause | https://github.com/vega/altair |
-| [matplotlib](https://github.com/matplotlib/matplotlib) | ≥3.8.0 | Matplotlib License | https://github.com/matplotlib/matplotlib |
-| [flash-attn](https://github.com/Dao-AILab/flash-attention) (optional) | unpinned | BSD-3-Clause | https://github.com/Dao-AILab/flash-attention |
-| [packaging](https://github.com/pypa/packaging) (tests) | unpinned | Apache-2.0 OR BSD-2-Clause | https://github.com/pypa/packaging |
-| [pytest](https://github.com/pytest-dev/pytest) (tests) | ≥7.0 | MIT | https://github.com/pytest-dev/pytest |
-| [pytest-cov](https://github.com/pytest-dev/pytest-cov) (tests) | ≥4.0 | MIT | https://github.com/pytest-dev/pytest-cov |
-
-</details>
